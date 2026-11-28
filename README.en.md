@@ -186,7 +186,7 @@ aws-sa-associate-labs/
 
 ## 🎓 About the Programs
 
-**Escola da Nuvem** is a free cloud computing training program focused on people facing socioeconomic vulnerability in Brazil. I participated in Class C10 OUT – DPCN 19, which covered the AWS Certified Solutions Architect – Associate curriculum through live sessions, learning materials, and the hands-on labs that make up the Mandatory track in this repository.
+**Escola da Nuvem** is an online distance-learning (EAD) institution focused on cloud training programs, primarily in partnership with Amazon Web Services (AWS). I participated in Class C10 OUT – DPCN 19, which covered the AWS Certified Solutions Architect – Associate curriculum through live sessions, learning materials, and the hands-on labs that make up the Mandatory track in this repository.
 
 **AWS Skill Builder** is Amazon Web Services' official learning platform, offering courses, guided labs, and certification practice exams. The 15 labs in the Optional track were completed independently on this platform, extending coverage of the SAA-C03 domains beyond the mandatory program content.
 

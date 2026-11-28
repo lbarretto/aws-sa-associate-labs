@@ -186,7 +186,7 @@ aws-sa-associate-labs/
 
 ## 🎓 Sobre os Programas
 
-**Escola da Nuvem** é um programa de capacitação gratuito em computação em nuvem voltado a pessoas em situação de vulnerabilidade socioeconômica no Brasil. Participei da Turma C10 OUT – DPCN 19, que cobriu o currículo da certificação AWS Certified Solutions Architect – Associate com aulas ao vivo, materiais didáticos e os laboratórios práticos que compõem a trilha Mandatory deste repositório.
+A **Escola da Nuvem** é uma instituição de ensino EAD com programas de capacitação em nuvem em parceria primariamente com a Amazon Web Services (AWS). Participei da Turma C10 OUT – DPCN 19, que cobriu o currículo da certificação AWS Certified Solutions Architect – Associate com aulas ao vivo, materiais didáticos e os laboratórios práticos que compõem a trilha Mandatory deste repositório.
 
 **AWS Skill Builder** é a plataforma oficial de aprendizado da Amazon Web Services, com cursos, laboratórios guiados e simulados de certificação. Os 15 labs da trilha Optional foram realizados de forma autônoma nessa plataforma, ampliando a cobertura dos domínios do SAA-C03 além do conteúdo obrigatório do programa.
 
