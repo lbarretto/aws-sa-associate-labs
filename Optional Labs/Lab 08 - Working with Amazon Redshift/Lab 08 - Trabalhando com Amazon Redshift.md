@@ -161,8 +161,6 @@ No console do Amazon Redshift, criei o cluster `lab` com 2 nós `ra3.large`, ban
 | Criação do cluster `lab` (`ra3.large`) | Cluster provisionado e com status Disponível | ✅ |
 | Associação do perfil `Redshift-Role` | Perfil associado ao cluster | ✅ |
 
-> 📷 *[Imagem pendente: Envie o print referente ao cluster `lab` com status Disponível para atualização]*
-
 ### 🔌 Etapa 2: Conexão pelo pgweb
 
 Copiei o endpoint do cluster, removi o sufixo `:5439/lab` e informei o host, o usuário `master`, o banco `lab` e a porta `5439` na tela de login do `pgweb`.
@@ -170,8 +168,6 @@ Copiei o endpoint do cluster, removi o sufixo `:5439/lab` e informei o host, o u
 | Teste / Ação Realizada | Resultado Observado | Status |
 |---|---|---|
 | Conexão ao cluster pelo `pgweb` | Sessão estabelecida com o banco `lab` | ✅ |
-
-> 📷 *[Imagem pendente: Envie o print referente à conexão do pgweb para atualização]*
 
 ### 🧱 Etapa 3: Criação da tabela `flights` e carga com `COPY`
 
@@ -435,8 +431,6 @@ No console, abri o **Monitoramento de consultas**, atualizei a lista e localizei
 |---|---|---|
 | Monitoramento de consultas | Histórico do `COPY` e das queries disponível | ✅ |
 | Aba Manutenção > Snapshots | Snapshot automático criado | ✅ |
-
-> 📷 *[Imagem pendente: Envie os prints do Monitoramento de consultas e dos Snapshots para atualização]*
 
 ---
 

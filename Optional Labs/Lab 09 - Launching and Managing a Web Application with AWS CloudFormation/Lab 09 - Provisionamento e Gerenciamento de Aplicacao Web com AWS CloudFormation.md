@@ -234,8 +234,6 @@ Outputs:
 | **Tarefa 7:** atualizei a pilha com o `lab5.yaml`, informando `VPCPublicSubnetAZ`, e aguardei 3 minutos após o `UPDATE_COMPLETE` | O `WebsiteURL` virou o nome DNS do balanceador e exibiu "Highly available, load balanced stack updated version via UpdateStack" | ✅ |
 | **Tarefa 7:** revisei a guia Recursos da pilha | Perfil de instância do IAM, grupo de segurança, balanceador ELB e Launch Template com grupo de Auto Scaling | ✅ |
 
-> 📷 *[Imagem pendente: Envie prints do status das pilhas, do site (WebsiteURL) e da lista de recursos da pilha Lab-3 se quiser evidências visuais]*
-
 ---
 
 ## 🔍 Validação

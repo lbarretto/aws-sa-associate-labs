@@ -1,0 +1,10 @@
+{
+    "triggerSource": "VerifyAuthChallengeResponse_Authentication",
+    "request": {
+        "challengeAnswer": "CHALLENGE_CODE",
+        "privateChallengeParameters": {
+            "answer": "CHALLENGE_CODE"
+        }
+    },
+    "response": {}
+}

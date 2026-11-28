@@ -1,0 +1,25 @@
+sh-5.2$ ping -c 4 10.0.1.183
+PING 10.0.1.183 (10.0.1.183) 56(84) bytes of data.
+64 bytes from 10.0.1.183: icmp_seq=1 ttl=127 time=0.329 ms
+64 bytes from 10.0.1.183: icmp_seq=2 ttl=127 time=0.340 ms
+64 bytes from 10.0.1.183: icmp_seq=3 ttl=127 time=1.04 ms
+64 bytes from 10.0.1.183: icmp_seq=4 ttl=127 time=0.362 ms
+
+--- 10.0.1.183 ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3110ms
+rtt min/avg/max/mdev = 0.329/0.516/1.035/0.299 ms
+sh-5.2$ nc -zv 10.0.1.183 80
+Ncat: Version 7.93 ( https://nmap.org/ncat )
+Ncat: Connected to 10.0.1.183:80.
+Ncat: 0 bytes sent, 0 bytes received in 0.01 seconds.
+sh-5.2$ curl -I 32.192.47.185
+HTTP/1.1 200 OK
+Date: Sat, 28 Nov 2026 13:48:45 GMT
+Server: Apache/2.4.71 (Amazon Linux)
+Last-Modified: Sat, 28 Nov 2026 13:18:28 GMT
+ETag: "62a-66156033252c6"
+Accept-Ranges: bytes
+Content-Length: 1578
+Content-Type: text/html; charset=UTF-8
+
+sh-5.2$ 

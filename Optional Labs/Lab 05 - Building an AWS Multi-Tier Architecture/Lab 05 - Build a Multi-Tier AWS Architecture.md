@@ -163,8 +163,6 @@ No screenshots have been attached to this README yet. The table below lists the 
 | Target group health | Registered instances show as healthy |
 | Access through the ALB | The WordPress login page opens at the ALB DNS name followed by `/wp-login.php` |
 
-> 📷 **Screenshot pending:** the final evidence (WordPress login page reached through the ALB) still needs to be added. Place the image in `docs/images/` and reference it here with a figure caption.
-
 ---
 
 ## 🔍 Validation

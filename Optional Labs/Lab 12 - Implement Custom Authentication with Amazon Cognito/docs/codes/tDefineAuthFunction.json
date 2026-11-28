@@ -1,0 +1,7 @@
+{
+  "triggerSource": "DefineAuthChallenge_Authentication",
+  "request": {
+    "session": []
+  },
+  "response": {}
+}

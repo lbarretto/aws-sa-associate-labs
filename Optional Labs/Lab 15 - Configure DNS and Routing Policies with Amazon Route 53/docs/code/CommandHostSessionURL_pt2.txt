@@ -1,0 +1,62 @@
+sh-5.2$ nslookup www.anycompany.internal
+Server:         10.0.0.2
+Address:        10.0.0.2#53
+
+Non-authoritative answer:
+Name:   www.anycompany.internal
+Address: 10.0.1.183
+
+sh-5.2$ dig www.anycompany.internal
+
+; <<>> DiG 9.18.50 <<>> www.anycompany.internal
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 9079
+;; flags: qr rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 4096
+;; QUESTION SECTION:
+;www.anycompany.internal.       IN      A
+
+;; ANSWER SECTION:
+www.anycompany.internal. 273    IN      A       10.0.1.183
+
+;; Query time: 0 msec
+;; SERVER: 10.0.0.2#53(10.0.0.2) (UDP)
+;; WHEN: Sat Nov 28 14:11:51 UTC 2026
+;; MSG SIZE  rcvd: 68
+
+sh-5.2$ curl -Iv http://www.anycompany.internal
+* Host www.anycompany.internal:80 was resolved.
+* IPv6: (none)
+* IPv4: 10.0.1.183
+*   Trying 10.0.1.183:80...
+* Established connection to www.anycompany.internal (10.0.1.183 port 80) from 10.0.1.70 port 36682 
+* using HTTP/1.x
+> HEAD / HTTP/1.1
+> Host: www.anycompany.internal
+> User-Agent: curl/8.21.0
+> Accept: */*
+> 
+* Request completely sent off
+< HTTP/1.1 200 OK
+HTTP/1.1 200 OK
+< Date: Sat, 28 Nov 2026 14:13:14 GMT
+Date: Sat, 28 Nov 2026 14:13:14 GMT
+< Server: Apache/2.4.71 (Amazon Linux)
+Server: Apache/2.4.71 (Amazon Linux)
+< Last-Modified: Sat, 28 Nov 2026 13:18:28 GMT
+Last-Modified: Sat, 28 Nov 2026 13:18:28 GMT
+< ETag: "62a-66156033252c6"
+ETag: "62a-66156033252c6"
+< Accept-Ranges: bytes
+Accept-Ranges: bytes
+< Content-Length: 1578
+Content-Length: 1578
+< Content-Type: text/html; charset=UTF-8
+Content-Type: text/html; charset=UTF-8
+< 
+
+* Connection #0 to host www.anycompany.internal:80 left intact
+sh-5.2$ 

@@ -1,0 +1,5 @@
+{
+    "httpMethod": "POST",
+    "path": "/resultado",
+    "body": "{\"playerName\":\"Teste\",\"score\":800,\"attempts\":12,\"time\":60,\"pairs\":6}"
+}

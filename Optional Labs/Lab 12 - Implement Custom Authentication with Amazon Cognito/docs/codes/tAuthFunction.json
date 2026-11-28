@@ -1,0 +1,9 @@
+{
+    "triggerSource": "CreateAuthChallenge_Authentication",
+    "request": {
+        "userAttributes": {
+            "email": "jane@example.com"
+        }
+    },
+    "response": {}
+}

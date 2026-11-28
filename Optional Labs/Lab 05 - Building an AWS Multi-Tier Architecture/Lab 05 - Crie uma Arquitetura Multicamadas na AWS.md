@@ -163,8 +163,6 @@ Ainda não há prints anexados a este README. A tabela abaixo lista as verifica�
 | Integridade do grupo de destino | As instâncias registradas aparecem como íntegras |
 | Acesso pelo ALB | A página de login do WordPress abre no nome DNS do ALB seguido de `/wp-login.php` |
 
-> 📷 **Print pendente:** falta incluir a evidência final (página de login do WordPress acessada pelo ALB). Coloque a imagem em `docs/images/` e referencie aqui com uma legenda de figura.
-
 ---
 
 ## 🔍 Validação

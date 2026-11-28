@@ -234,8 +234,6 @@ Outputs:
 | **Task 7:** I updated the stack with `lab5.yaml`, providing `VPCPublicSubnetAZ`, and waited 3 minutes after `UPDATE_COMPLETE` | The `WebsiteURL` became the load balancer DNS name and showed "Highly available, load balanced stack updated version via UpdateStack" | ✅ |
 | **Task 7:** I reviewed the stack's Resources tab | IAM instance profile, security group, ELB load balancer and Launch Template with an Auto Scaling group | ✅ |
 
-> 📷 *[Pending image: Send screenshots of the stack statuses, the website (WebsiteURL) and the Lab-3 stack resource list if you want visual evidence]*
-
 ---
 
 ## 🔍 Validation

@@ -1,0 +1,45 @@
+sh-5.2$ nslookup alb.anycompany.internal
+Server:         10.0.0.2
+Address:        10.0.0.2#53
+
+Non-authoritative answer:
+Name:   alb.anycompany.internal
+Address: 3.222.244.226
+Name:   alb.anycompany.internal
+Address: 35.174.209.51
+
+sh-5.2$ curl -Iv http://alb.anycompany.internal
+* Host alb.anycompany.internal:80 was resolved.
+* IPv6: (none)
+* IPv4: 35.174.209.51, 3.222.244.226
+*   Trying 35.174.209.51:80...
+* Established connection to alb.anycompany.internal (35.174.209.51 port 80) from 10.0.1.70 port 46752 
+* using HTTP/1.x
+> HEAD / HTTP/1.1
+> Host: alb.anycompany.internal
+> User-Agent: curl/8.21.0
+> Accept: */*
+> 
+* Request completely sent off
+< HTTP/1.1 200 OK
+HTTP/1.1 200 OK
+< Date: Sat, 28 Nov 2026 14:33:18 GMT
+Date: Sat, 28 Nov 2026 14:33:18 GMT
+< Content-Type: text/html; charset=UTF-8
+Content-Type: text/html; charset=UTF-8
+< Content-Length: 1486
+Content-Length: 1486
+< Connection: keep-alive
+Connection: keep-alive
+< Server: Apache/2.4.71 (Amazon Linux)
+Server: Apache/2.4.71 (Amazon Linux)
+< Last-Modified: Sat, 28 Nov 2026 13:20:47 GMT
+Last-Modified: Sat, 28 Nov 2026 13:20:47 GMT
+< ETag: "5ce-661560b795aaf"
+ETag: "5ce-661560b795aaf"
+< Accept-Ranges: bytes
+Accept-Ranges: bytes
+< 
+
+* Connection #0 to host alb.anycompany.internal:80 left intact
+sh-5.2$ 
